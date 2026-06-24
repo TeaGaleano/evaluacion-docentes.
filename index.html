@@ -1,0 +1,215 @@
+<!DOCTYPE html> 
+<html lang='es'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Autoevaluación al Desempeño</title>
+
+<style>
+body{font-family:Segoe UI,sans-serif;background:#eef4ff;margin:0;padding:20px}
+.box{max-width:1400px;margin:auto;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.15)}
+header{background:linear-gradient(135deg,#2563eb,#06b6d4);color:#fff;padding:25px;text-align:center}
+section{padding:20px}
+.t{background:#2563eb;color:#fff;padding:10px;border-radius:10px;margin:15px 0}
+table{width:100%;border-collapse:collapse}
+th,td{border:1px solid #ddd;padding:8px}
+th{background:#f5f5f5}
+.factor{text-align:left}
+.o{cursor:pointer;text-align:center}
+.s{background:#2563eb;color:#fff;font-weight:bold}
+.total{position:sticky;bottom:0;background:#10b981;color:#fff;padding:20px;text-align:center;font-size:28px}
+button{cursor:pointer}
+</style>
+</head>
+
+<body>
+
+<div class='box'>
+<header>
+<h1>AUTOEVALUACIÓN AL DESEMPEÑO</h1>
+</header>
+
+<section>
+
+<!-- 1 -->
+<div class='t'>1. Disciplina laboral (20 pts)</div>
+<table>
+<tr><th>Indicador</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr>
+
+<tr>
+<td class='factor'>Asistencia</td>
+<td class='o' data-v='1'>1</td><td class='o' data-v='2'>2</td><td class='o' data-v='3'>3</td><td class='o' data-v='4'>4</td><td class='o' data-v='5'>5</td>
+</tr>
+
+<tr>
+<td class='factor'>Puntualidad</td>
+<td class='o' data-v='1'>1</td><td class='o' data-v='2'>2</td><td class='o' data-v='3'>3</td><td class='o' data-v='4'>4</td><td class='o' data-v='5'>5</td>
+</tr>
+
+<tr>
+<td class='factor'>Aprovechamiento de la jornada laboral</td>
+<td class='o' data-v='1'>1</td><td class='o' data-v='2'>2</td><td class='o' data-v='3'>3</td><td class='o' data-v='4'>4</td><td class='o' data-v='5'>5</td>
+</tr>
+
+<tr>
+<td class='factor'>Comportamiento durante la jornada laboral</td>
+<td class='o' data-v='1'>1</td><td class='o' data-v='2'>2</td><td class='o' data-v='3'>3</td><td class='o' data-v='4'>4</td><td class='o' data-v='5'>5</td>
+</tr>
+</table>
+
+<!-- 2 -->
+<div class='t'>2. Responsabilidad (30 pts)</div>
+<table>
+<tr><th>Indicador</th><th>2</th><th>4</th><th>6</th><th>8</th><th>9</th></tr>
+
+<tr>
+<td class='factor'>Dominio y conocimiento de su trabajo</td>
+<td class='o' data-v='2'>2</td><td class='o' data-v='4'>4</td><td class='o' data-v='6'>6</td><td class='o' data-v='8'>8</td><td class='o' data-v='9'>9</td>
+</tr>
+
+<tr>
+<td class='factor'>Planificación del trabajo</td>
+<td class='o' data-v='2'>2</td><td class='o' data-v='4'>4</td><td class='o' data-v='6'>6</td><td class='o' data-v='8'>8</td><td class='o' data-v='9'>9</td>
+</tr>
+
+<tr>
+<td class='factor'>Cumplimiento de orientaciones</td>
+<td class='o' data-v='1'>1</td><td class='o' data-v='2'>2</td><td class='o' data-v='4'>4</td><td class='o' data-v='5'>5</td><td class='o' data-v='6'>6</td>
+</tr>
+
+<tr>
+<td class='factor'>Calidad de trabajo realizado</td>
+<td class='o' data-v='1'>1</td><td class='o' data-v='2'>2</td><td class='o' data-v='4'>4</td><td class='o' data-v='5'>5</td><td class='o' data-v='6'>6</td>
+</tr>
+</table>
+
+<!-- 3 -->
+<div class='t'>3. Actitud y habilidad en el trabajo (30 pts)</div>
+<table>
+<tr><th>Indicador</th><th>1</th><th>2</th><th>3</th><th>3.5</th><th>4</th><th>5</th></tr>
+
+<tr><td class='factor'>Capacidad de liderazgo</td>
+<td class='o' data-v='1'>1</td><td class='o' data-v='2'>2</td><td class='o' data-v='3'>3</td><td class='o' data-v='4'>4</td><td class='o' data-v='5'>5</td></tr>
+
+<tr><td class='factor'>Vocación de servicio</td>
+<td class='o' data-v='1'>1</td><td class='o' data-v='2'>2</td><td class='o' data-v='3'>3</td><td class='o' data-v='4'>4</td><td class='o' data-v='5'>5</td></tr>
+
+<tr><td class='factor'>Compromiso institucional</td>
+<td class='o' data-v='1'>1</td><td class='o' data-v='2'>2</td><td class='o' data-v='3'>3</td><td class='o' data-v='4'>4</td><td class='o' data-v='5'>5</td></tr>
+
+<tr><td class='factor'>Trabajo en equipo</td>
+<td class='o' data-v='1'>1</td><td class='o' data-v='2'>2</td><td class='o' data-v='3'>3</td><td class='o' data-v='3.5'>3.5</td><td class='o' data-v='4'>4</td></tr>
+
+<tr><td class='factor'>Iniciativa y creatividad</td>
+<td class='o' data-v='1'>1</td><td class='o' data-v='2'>2</td><td class='o' data-v='3'>3</td><td class='o' data-v='3.5'>3.5</td><td class='o' data-v='4'>4</td></tr>
+
+<tr><td class='factor'>Relaciones interpersonales</td>
+<td class='o' data-v='1'>1</td><td class='o' data-v='2'>2</td><td class='o' data-v='3'>3</td><td class='o' data-v='3.5'>3.5</td><td class='o' data-v='4'>4</td></tr>
+
+<tr><td class='factor'>Comunicación</td>
+<td class='o' data-v='1'>1</td><td class='o' data-v='1.5'>1.5</td><td class='o' data-v='2'>2</td><td class='o' data-v='2.5'>2.5</td><td class='o' data-v='3'>3</td></tr>
+</table>
+
+<!-- 4 -->
+<div class='t'>4. Competencias (20 pts)</div>
+<table>
+<tr><th>Indicador</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr>
+
+<tr><td class='factor'>Auto organización</td>
+<td class='o' data-v='1'>1</td><td class='o' data-v='2'>2</td><td class='o' data-v='3'>3</td><td class='o' data-v='4'>4</td><td class='o' data-v='5'>5</td></tr>
+
+<tr><td class='factor'>Efectividad</td>
+<td class='o' data-v='1'>1</td><td class='o' data-v='2'>2</td><td class='o' data-v='3'>3</td><td class='o' data-v='4'>4</td><td class='o' data-v='5'>5</td></tr>
+
+<tr><td class='factor'>Logro</td>
+<td class='o' data-v='1'>1</td><td class='o' data-v='2'>2</td><td class='o' data-v='3'>3</td><td class='o' data-v='4'>4</td><td class='o' data-v='5'>5</td></tr>
+
+<tr><td class='factor'>Análisis</td>
+<td class='o' data-v='1'>1</td><td class='o' data-v='2'>2</td><td class='o' data-v='3'>3</td><td class='o' data-v='4'>4</td><td class='o' data-v='5'>5</td></tr>
+</table>
+
+</section>
+
+<div class='total'>TOTAL: <span id='t'>0</span> / 100</div>
+
+<div style="text-align:center;margin:20px">
+<button onclick="guardar()">💾 Guardar Evaluación</button>
+<button onclick="verAdmin()">🔐 ADMIN</button>
+<button onclick="limpiarAdmin()">🧹 LIMPIAR</button>
+</div>
+
+</div>
+
+<!-- FIREBASE -->
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/12.15.0/firebase-app.js";
+import { getFirestore, collection, addDoc, getDocs, deleteDoc } 
+from "https://www.gstatic.com/firebasejs/12.15.0/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyBEZa...",
+  authDomain: "evaluacion-docentes-98c17.firebaseapp.com",
+  projectId: "evaluacion-docentes-98c17"
+};
+
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+
+// CALCULO
+document.querySelectorAll('.o').forEach(x=>{
+x.onclick=()=>{
+let r = x.parentElement;
+r.querySelectorAll('.o').forEach(a=>a.classList.remove('s'));
+x.classList.add('s');
+
+let total = 0;
+document.querySelectorAll('.o.s').forEach(sel=>{
+total += Number(sel.dataset.v);
+});
+
+document.getElementById('t').innerText = total.toFixed(1);
+}
+});
+
+// GUARDAR
+window.guardar = async ()=>{
+let docente = prompt("Nombre:");
+if(!docente) return;
+
+await addDoc(collection(db,"evaluaciones"),{
+docente,
+total: document.getElementById("t").innerText
+});
+
+alert("Guardado en la nube");
+}
+
+// ADMIN
+window.verAdmin = async ()=>{
+let pass = prompt("Clave:");
+if(pass !== "2104") return;
+
+let snap = await getDocs(collection(db,"evaluaciones"));
+let txt = "";
+
+snap.forEach(d=>{
+txt += `${d.data().docente} = ${d.data().total}\n`;
+});
+
+alert(txt);
+}
+
+// LIMPIAR
+window.limpiarAdmin = async ()=>{
+let pass = prompt("Clave:");
+if(pass !== "2104") return;
+
+let snap = await getDocs(collection(db,"evaluaciones"));
+snap.forEach(d=>deleteDoc(d.ref));
+
+alert("Limpio");
+}
+</script>
+
+</body>
+</html>
